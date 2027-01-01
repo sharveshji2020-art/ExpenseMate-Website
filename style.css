@@ -132,6 +132,7 @@ details p { margin: 0; padding: 0 1.25rem 1.2rem; color: var(--muted); }
 
 .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; font-style: normal; }
 .legal h3 { margin-top: 2rem; font-size: 1.1rem; }
+.credit { display: inline-block; margin: .75rem 0 0; padding-left: .9rem; border-left: 3px solid var(--accent); }
 
 /* Text you still need to replace */
 .placeholder, details p.placeholder { color: var(--muted); font-style: italic; text-decoration: underline dashed var(--accent); text-underline-offset: 4px; overflow-wrap: anywhere; }
